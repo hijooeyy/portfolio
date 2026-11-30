@@ -750,7 +750,7 @@ button {
 .project-type-label {
   display: inline-block;
   margin-bottom: 7px;
-  color: #9a8617;
+  color: #C5A58F;
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -758,13 +758,13 @@ button {
 }
 
 .project-type-label.is-team {
-  color: orangered;
+  color: #8EA9B5;
 }
 
 /* 브랜드별 색상 start */
 /* 이 부분을 지우면 포트폴리오 메인 컬러를 사용하실 수 있습니다. */
 .brand1_color h3 {
-  color: #EBA8A4;
+  color: #F58C9C;
 }
 
 .brand1_color .tag a {
@@ -788,7 +788,7 @@ button {
 }
 
 .brand2_color h3 {
-  color: #91C8B7;
+  color: #70B8DF;
 }
 
 .brand2_color .tag a {
